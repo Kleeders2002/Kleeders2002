@@ -28,7 +28,7 @@ An end-to-end IoT system for pharmaceutical cold-chain storage, validated by a 7
 |---|---|---|
 | [Vivid Studio](https://github.com/Kleeders2002/VividStudio) | React · Vite · Tailwind CSS | 🌐 Live — [vividstudio.dev](https://vividstudio.dev) |
 | Akahl Catalogue | React.js · PostgreSQL (Neon) · Render | 🟢 Live in production (client: Akahl Style) |
-| Akahl Club | Next.js · FastAPI · Stripe | 🟡 Ready for launch (client: Akahl Style) |
+| Akahl Club | React (Vite) · Express · Prisma · Stripe | 🟡 Ready for launch (client: Akahl Style) |
 
 ---
 
